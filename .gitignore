@@ -1,0 +1,10 @@
+/build/
+/sdkconfig
+/sdkconfig.old
+/dependencies.lock
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
